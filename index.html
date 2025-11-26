@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Untuk Kamu</title>
+
+  <!-- Ganti foto.jpg dan song.mp3 sesuai kebutuhan -->
+  <!-- Form akan mengirim ke deta.rjbolt08@gmail.com via formsubmit.co -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{--accent:#ff4f8b;--bg1:#fff0f6;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(120deg,var(--bg1),#fff);color:#222}
+    header{padding:60px 18px;text-align:center}
+    h1{font-family:'Great Vibes',cursive;font-size:3.8rem;margin:.1rem 0}
+    p.lead{margin-top:6px;opacity:.85}
+    .wrap{max-width:880px;margin:20px auto;padding:18px}
+    .card{background:var(--card);border-radius:16px;padding:20px;margin:18px 0;box-shadow:0 8px 30px rgba(0,0,0,.06);transition:.25s}
+    .card:hover{transform:translateY(-6px)}
+    .row{display:flex;gap:18px;flex-wrap:wrap}
+    .col{flex:1 1 300px;min-width:260px}
+    img.hero{width:100%;border-radius:12px;display:block;object-fit:cover;height:300px}
+    .btn{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;cursor:pointer;border:none}
+    .btn.secondary{background:#333}
+    .center{text-align:center}
+    textarea,input{width:100%;padding:12px;border-radius:10px;border:1px solid #eee;margin-top:8px;font-size:14px}
+    footer{padding:18px;text-align:center;opacity:.7}
+    .small{font-size:.9rem;color:#555}
+    /* responsive */
+    @media (max-width:520px){h1{font-size:2.6rem} .row{flex-direction:column}}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Teresya ❤️</h1>
+  <p class="lead">Aku harap kamu mau membalas tulus dari hati.
+ </p>
+</header>
+
+<div class="wrap">
+
+  <!-- HERO: FOTO -->
+  <div class="card">
+    <!-- Sayang.jpg -->
+    <img src="Sayang.jpg" alt="Foto" class="hero" id="heroPhoto" onerror="this.style.display='none'">
+    <p class="small center" style="margin-top:10px"> ❤️ <code>Foto ini adalah manusia yang dapat menyembuhkan luka aku.</p>
+  </div>
+
+  <!-- PESAN DARI HATI -->
+  <div class="card row">
+    <div class="col">
+      <h2 style="margin:0 0 8px">Aku mau kamu tahu</h2>
+      <p class="small">“Aku tenang kalau bersandar pada caramu melihat dunia. Kamu nggak cuma aku suka — kamu aku percayai.
+
+Ada cara kamu hadir yang bikin hari biasa terasa lebih jernih.
+
+Kamu itu bukan sekadar penting. Kamu itu titik kenyang dari keresahan yang biasanya nggak ada ujungnya.”</p>
+      <div style="margin-top:14px" class="center">
+        <button class="btn" id="playBtn">Putar Lagu</button>
+        <button class="btn secondary" id="openForm">Jawab Sekarang</button>
+      </div>
+    </div>
+
+    <div class="col" style="display:flex;align-items:center;justify-content:center;flex-direction:column">
+      <div style="text-align:center;max-width:320px">
+        <h3 style="margin:.2rem 0">dan selalu tahu</h3>
+        <p class="small">“Aku nggak butuh alasan panjang. Kamu hadir, dan itu cukup menjelaskan kenapa aku bertahan.
+
+Aku nggak mencari sempurna. Aku mencari seseorang yang membuat hidup terasa masuk akal. Dan itu kamu.”</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORM (FormSubmit) -->
+  <div class="card" id="formCard" style="display:none">
+    <h3 style="margin:0 0 8px">Tulis sesuatu untukku</h3>
+    <form action="https://formsubmit.co/deta.rjbolt08@gmail.com" method="POST" id="loveForm">
+      <!-- non-captcha untuk pengalaman lebih mulus -->
+      <input type="hidden" name="_captcha" value="false">
+      <!-- optional: redirect ke thank you page (ubah sesuai kebutuhan) -->
+      <input type="hidden" name="_next" value="https://formsubmit.co/thanks">
+      <label class="small">Nama</label>
+      <input type="text" name="nama" placeholder="Namamu..." required>
+      <label class="small" style="margin-top:8px">Jawaban</label>
+      <textarea name="jawaban" rows="6" placeholder="Tulis apa yang kamu rasakan..." required></textarea>
+
+      <!-- opsional: tambahkan subject -->
+      <input type="hidden" name="_subject" value="Balasan dari Hati Kamu">
+
+      <div style="margin-top:12px;text-align:right">
+        <button type="submit" class="btn">Kirim ke Emailku</button>
+      </div>
+    </form>
+
+    <p class="small" style="margin-top:12px">Setelah dia kirim, kamu akan menerima email (cek Inbox/Spam). FormSubmit pertama kali akan kirim email verifikasi ke alamat email tujuan — buka inbox kamu dan konfirmasi kalau diminta.</p>
+  </div>
+
+  <!-- THANKS / INSTRUCTIONS -->
+  <div class="card small center">
+    <p style="margin:6px 0"><strong>Catatan teknis singkat:</strong></p>
+    <ul style="text-align:left;display:inline-block;margin:0;padding-left:18px">
+      <li>I Love You ❤️ </code>.</li>
+      <li>1 4 3</li>
+      <li> Tetap sama aku ya sayang. <code></code></li>
+    </ul>
+  </div>
+
+</div>
+
+<footer>
+  Dibuat dengan tujuan jujur — bukan sekadar estetika. Good luck.
+</footer>
+
+<audio id="bgAudio">
+  <source src="Kasih.mp3" type="audio/mp3">
+</audio>
+
+
+<script>
+  // UI interactions
+  const playBtn = document.getElementById('playBtn');
+  const audio = document.getElementById('bgAudio');
+  const openFormBtn = document.getElementById('openForm');
+  const formCard = document.getElementById('formCard');
+
+  playBtn.addEventListener('click', () => {
+    // Try play; browsers require user gesture
+    audio.play().then(() => {
+      playBtn.innerText = 'Lagu Diputar';
+      playBtn.disabled = true;
+    }).catch(err => {
+      alert('Browser memblokir autoplay. Tekan tombol lagi atau izinkan pemutaran.');
+    });
+  });
+
+  openFormBtn.addEventListener('click', () => {
+    formCard.style.display = formCard.style.display === 'none' ? 'block' : 'none';
+    window.scrollTo({ top: formCard.offsetTop - 20, behavior: 'smooth' });
+  });
+
+  // Optional: if the user opens the page and localStorage has a saved preview
+  window.addEventListener('load', () => {
+    // no-op, reserved for future enhancements
+  });
+</script>
+
+</body>
+</html>
